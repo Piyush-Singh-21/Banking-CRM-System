@@ -1,0 +1,16 @@
+<apex:page standardController="Account" extensions="accountlistController">
+    <apex:sectionHeader title="Recent Accounts" subtitle="Overview List"/>
+    <apex:pageBlock title="Recent Accounts">
+    <!---table Component to show Account records List--->
+    <apex:pageBlockTable value="{!accountList}" var="acc">
+                         <apex:column headerValue="Account name">
+        <!---Hyperlink to make Account Name as Clickable link--->
+        <apex:outputLink value="{!acc.Id}">{!acc.Name}</apex:outputLink>
+        </apex:column>
+        <apex:column Value="{!acc.Industry}"/>
+        <apex:column Value="{!acc.AnnualRevenue}"/>
+        <apex:column Value="{!acc.Phone}"/>
+        
+    </apex:pageBlockTable>
+    </apex:pageBlock>    
+</apex:page>

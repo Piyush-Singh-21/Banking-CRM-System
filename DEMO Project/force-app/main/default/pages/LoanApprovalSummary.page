@@ -1,0 +1,94 @@
+<apex:page standardController="Loan_Application__c"
+           renderAs="pdf"
+           showHeader="false"
+           sidebar="false">
+
+    <div style="text-align:center;">
+        <h1>Loan Approval Summary</h1>
+        <p>Loan Application Details</p>
+    </div>
+
+    <hr/>
+
+    <table style="width:100%; border-collapse:collapse;">
+
+        <tr>
+            <td style="padding:8px; border:1px solid #ccc;">
+                <b>Application Number</b>
+            </td>
+            <td style="padding:8px; border:1px solid #ccc;">
+                {!Loan_Application__c.Name}
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:8px; border:1px solid #ccc;">
+                <b>Loan Amount</b>
+            </td>
+            <td style="padding:8px; border:1px solid #ccc;">
+                {!Loan_Application__c.Loan_Amount__c}
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:8px; border:1px solid #ccc;">
+                <b>Interest Rate</b>
+            </td>
+            <td style="padding:8px; border:1px solid #ccc;">
+                {!Loan_Application__c.Interest_Rate__c}%
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:8px; border:1px solid #ccc;">
+                <b>Tenure</b>
+            </td>
+            <td style="padding:8px; border:1px solid #ccc;">
+                {!Loan_Application__c.Tenure__c} Years
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:8px; border:1px solid #ccc;">
+                <b>Purpose</b>
+            </td>
+            <td style="padding:8px; border:1px solid #ccc;">
+                {!Loan_Application__c.Purpose__c}
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:8px; border:1px solid #ccc;">
+                <b>Application Status</b>
+            </td>
+            <td style="padding:8px; border:1px solid #ccc;">
+                {!Loan_Application__c.Application_Status__c}
+            </td>
+        </tr>
+
+        <tr>
+            <td style="padding:8px; border:1px solid #ccc;">
+                <b>Application Date</b>
+            </td>
+            <td style="padding:8px; border:1px solid #ccc;">
+                {!Loan_Application__c.Application_Date__c}
+            </td>
+        </tr>
+
+    </table>
+
+    <br/>
+
+    <p>
+        <b>Approval Summary:</b>
+        This document provides a printable summary of the loan application
+        and its current approval status.
+    </p>
+
+    <br/><br/>
+
+    <p style="text-align:center;">
+        Generated from Salesforce Loan Management System
+    </p>
+
+</apex:page>

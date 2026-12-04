@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Account Details" icon-name = "standard:contact">
+        <template if:true={variable}>
+            <lightning-datatable
+            key-field="id"
+            data={contactData}
+            show-row-number-column
+            hide-checkbox-column = "true"
+            columns={columns}>
+            </lightning-datatable>
+</template>
+</lightning-card> 
+</template>

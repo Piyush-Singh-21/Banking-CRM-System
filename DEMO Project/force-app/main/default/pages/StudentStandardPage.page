@@ -1,0 +1,29 @@
+<apex:page standardController="Student__c">
+
+    <apex:form >
+
+        <apex:pageBlock title="Student Information">
+
+            <apex:pageBlockButtons >
+                <apex:commandButton action="{!edit}" value="Edit"/>
+                <apex:commandButton action="{!delete}" value="Delete"/>
+                <apex:commandButton action="{!save}" value="Save"/>
+                <apex:commandButton action="{!cancel}" value="Cancel"/>
+            </apex:pageBlockButtons>
+
+            <apex:pageBlockSection columns="2">
+
+                <apex:inputField value="{!Student__c.Name}"/>
+                <apex:inputField value="{!Student__c.Email__c}"/>
+                <apex:inputField value="{!Student__c.Phone__c}"/>
+                <apex:inputField value="{!Student__c.Percentage__c}"/>
+                <apex:inputField value="{!Student__c.Course__c}"/>
+                <apex:inputField value="{!Student__c.Fees_Paid__c}"/>
+
+            </apex:pageBlockSection>
+
+        </apex:pageBlock>
+
+    </apex:form>
+
+</apex:page>

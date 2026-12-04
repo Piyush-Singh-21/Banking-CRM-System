@@ -1,0 +1,55 @@
+<apex:page standardController="Student__c">
+
+    <apex:pageBlock title="Student Profile">
+
+        <!-- Student Information -->
+        <apex:pageBlockSection title="Student Information" columns="2">
+
+            <apex:outputField value="{!Student__c.Name}"/>
+
+            <apex:outputField value="{!Student__c.Email__c}"/>
+
+            <apex:outputField value="{!Student__c.Phone__c}"/>
+
+            <apex:outputField value="{!Student__c.Course__c}"/>
+
+            <apex:outputField value="{!Student__c.Admission_Date__c}"/>
+
+            <!-- Corrected API Name -->
+            <apex:outputField value="{!Student__c.Status__c}"/>
+
+        </apex:pageBlockSection>
+
+
+        <!-- Fee Information -->
+        <apex:pageBlockSection title="Fee Information" columns="2">
+
+            <apex:outputField value="{!Student__c.Total_Fees__c}"/>
+
+            <apex:outputField value="{!Student__c.Fees_Paid__c}"/>
+
+            <apex:outputField value="{!Student__c.Remaining_Fees__c}"/>
+
+        </apex:pageBlockSection>
+
+
+        <!-- Eligibility Information -->
+        <apex:pageBlockSection title="Eligibility">
+
+            <apex:outputPanel rendered="{!Student__c.Is_Eligible__c}">
+
+                <apex:outputText value="Eligible for Admission"/>
+
+            </apex:outputPanel>
+
+            <apex:outputPanel rendered="{!NOT(Student__c.Is_Eligible__c)}">
+
+                <apex:outputText value="Not Eligible"/>
+
+            </apex:outputPanel>
+
+        </apex:pageBlockSection>
+
+    </apex:pageBlock>
+
+</apex:page>

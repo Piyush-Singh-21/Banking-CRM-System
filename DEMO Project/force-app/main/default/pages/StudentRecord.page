@@ -1,0 +1,10 @@
+<apex:page standardController="Student__c">
+    <apex:form >
+        <apex:pageBlock title="Edit Student">
+            <apex:inputField value="{!Student__c.Name}" label="Student Name"/>
+            <apex:inputField value="{!Student__c.Gender__c}" label="Student Gender"/>
+            <apex:inputField value="{!Student__c.Percentage__c}" label="Student Percentage"/>
+            <apex:commandButton action="{!save}" value="Save"/>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>

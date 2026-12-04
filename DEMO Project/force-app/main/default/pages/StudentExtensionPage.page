@@ -1,0 +1,21 @@
+<apex:page standardController="Student__c" extensions="StudentExtension">
+
+    <apex:pageBlock title="Student Information">
+
+        <apex:pageBlockSection columns="2">
+
+            <apex:outputField value="{!Student__c.Name}"/>
+            <apex:outputField value="{!Student__c.Email__c}"/>
+            <apex:outputField value="{!Student__c.Phone__c}"/>
+            <apex:outputField value="{!Student__c.Percentage__c}"/>
+
+            <apex:outputText value="Welcome: {!WelcomeMessage}"/>
+            <apex:outputText value="Grade: {!Grade}"/>
+            <apex:outputText value="Scholarship: {!ScholarshipStatus}"/>
+            <apex:outputText value="Course Category: {!CourseCategory}"/>
+
+        </apex:pageBlockSection>
+
+    </apex:pageBlock>
+
+</apex:page>
